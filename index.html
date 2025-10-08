@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mikana Jewelry</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Mikana Jewelry</h1>
+    <p class="tagline">Beautiful. Luxurious. Affordable.</p>
+    <nav>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#collections">Collections</a></li>
+        <li><a href="#interactive">Explore</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>Our Story</h2>
+    <p>
+      “Mikana” comes from the Japanese word for “beautiful.” We offer luxurious, high-quality accessories that are both stylish and affordable. Inspired by Japanese elegance, Mikana empowers you to express your beauty with confidence.
+    </p>
+  </section>
+
+ <section id="collections">
+  <h2>Our Collections</h2>
+  <div class="products">
+    <div class="product-card">
+      <img src="https://mikana.jp/cdn/shop/products/SKU_TSURUKO_1.png?v=1665459229" alt="Statement Ring" .product-card img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+/>
+      <h3>Statement Rings</h3>
+      <p>Bold designs that elevate your look.</p>
+      <p class="price">₱150 – ₱300</p>
+    </div>
+    <div class="product-card">
+
+      <img src="https://mikana.jp/cdn/shop/files/IMADA_BLACK_1200x1200.jpg?v=1683278268" alt="Handbag" .product-card img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+/>
+      <h3>Handbags</h3>
+      <p>Elegant carriers for every occasion.</p>
+      <p class="price">₱200 – ₱499</p>
+    </div>
+    <div class="product-card">
+      <img src="https://lzd-img-global.slatic.net/g/p/f4194b2fc3dfbcdade7e7a1586729e59.jpg_720x720q80.jpg" alt="Necklace" .product-card img {
+  width: 50px;
+  height: 50px;
+  object-fit: cover;
+  border-radius: 6px;
+  margin-bottom: 0.5rem;
+}
+/>
+      <h3>Necklaces</h3>
+      <p>Delicate pieces that speak volumes.</p>
+      <p class="price">₱50 – ₱250</p>
+    </div>
+  </div>
+</section>
+
+  <section id="interactive">
+    <h2>Find Your Style</h2>
+    <p>Select your favorite accessory to reveal a style tip:</p>
+    <div class="buttons">
+      <button onclick="showTip('ring')">Statement Ring</button>
+      <button onclick="showTip('handbag')">Handbag</button>
+      <button onclick="showTip('necklace')">Necklace</button>
+    </div>
+    <div id="style-tip" class="tip-box"></div>
+  </section>
+<section id="reviews">
+  <h2>Customer Reviews</h2>
+  <div class="review-container">
+    <div class="review-card">
+      <p class="review-text">“The necklace I bought is so delicate and elegant. I wear it every day!”</p>
+      <p class="review-author">– Micah K.</p>
+    </div>
+    <div class="review-card">
+      <p class="review-text">“Mikana’s handbags are stunning. I get compliments wherever I go!”</p>
+      <p class="review-author">– Dani T.</p>
+    </div>
+    <div class="review-card">
+      <p class="review-text">“I love how bold and unique the statement rings are. They complete my look.”</p>
+      <p class="review-author">– Lhershey.</p>
+    </div>
+  </div>
+</section>
+
+  <footer>
+    <p>&copy; 2025 Mikana Jewelry. Crafted with care in the Philippines.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

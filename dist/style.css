@@ -1,0 +1,140 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #fdf9f6;
+  color: #333;
+}
+
+header {
+  background-color: #fff;
+  text-align: center;
+  padding: 2rem 1rem;
+  border-bottom: 1px solid #eee;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  color: #c59fc9;
+}
+
+.tagline {
+  font-style: italic;
+  color: #777;
+}
+
+nav ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+nav a {
+  text-decoration: none;
+  color: #c59fc9;
+  font-weight: bold;
+}
+
+section {
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+}
+
+.products {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.product-card {
+  background-color: #fff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 1rem;
+  text-align: center;
+  width: 250px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 6px;
+}
+
+.buttons {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+button {
+  padding: 0.7rem 1.2rem;
+  background-color: #c59fc9;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #a47aa8;
+}
+
+.tip-box {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #fff0f5;
+  border-left: 4px solid #c59fc9;
+  font-style: italic;
+  display: none;
+}
+#reviews {
+  background-color: #fffafc;
+  padding: 2rem;
+  text-align: center;
+}
+
+.review-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 1rem;
+}
+
+.review-card {
+  background-color: #ffffff;
+  border: 1px solid #eee;
+  border-radius: 8px;
+  padding: 1rem;
+  width: 280px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.review-text {
+  font-style: italic;
+  color: #555;
+}
+
+.review-author {
+  margin-top: 0.5rem;
+  font-weight: bold;
+  color: #c59fc9;
+}
+
+footer {
+  text-align: center;
+  padding: 1rem;
+  background-color: #fff;
+  border-top: 1px solid #eee;
+  font-size: 0.9rem;
+  color: #777;
+}
